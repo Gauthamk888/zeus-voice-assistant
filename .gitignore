@@ -1,0 +1,21 @@
+# large model files
+*.onnx
+*.bin
+*.pt
+*.gguf
+
+# database
+college_db/
+__pycache__/
+*.pyc
+
+# audio files
+*.wav
+noise_profile.prof
+noise_sample.wav
+
+# scraped data
+college_data.json
+
+# env
+.env

@@ -1,0 +1,10 @@
+faster-whisper
+ollama
+chromadb
+sentence-transformers
+piper-tts
+openwakeword
+lgpio
+beautifulsoup4
+requests
+numpy
